@@ -37,7 +37,7 @@ public class KnapsackRec {
 		}
 		else {
 			
-			if (items[k].getWeight() + currentProfit <= knapSackWeight) {
+			if (items[k].getWeight() + currentWeight <= knapSackWeight) {
 				
 				in[k] = true;
 				find (k + 1, currentProfit + items[k].getProfit(), 
