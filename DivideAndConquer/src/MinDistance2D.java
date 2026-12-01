@@ -95,7 +95,7 @@ public class MinDistance2D {
 			
 			Point2D current = points[i];
 			
-			for (int j = i + 1; j < boxCnt; i++) {
+			for (int j = i + 1; j < boxCnt; j++) {
 				
 				if (box[j].y - current.y >= delta)
 					break;
